@@ -1,0 +1,15 @@
+name: First workflow
+on: workflow_dispatch
+jobs:
+  first-job:
+    runs-on: ubuntu-22.04
+    steps:
+      - name: github actions 1 
+        run: echo "first job"
+
+  second-job:
+    runs-on: ubuntu-22.04
+    steps:
+      - name: github actions 2
+        run: echo "second job"
+        
